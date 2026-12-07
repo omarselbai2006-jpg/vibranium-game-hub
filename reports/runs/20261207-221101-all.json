@@ -1,0 +1,2876 @@
+{
+ "id": "20261207-221101-all",
+ "task": "all",
+ "title": "Барлық тесттер",
+ "status": "passed",
+ "started_at": "2026-12-07T22:11:01.442227+00:00",
+ "cases": [
+  {
+   "category": "unit",
+   "name": "test_booking_price",
+   "title": "Баға формуласы",
+   "outcome": "passed",
+   "seconds": 0.0008,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_periods_overlap[9-12-False]",
+   "title": "Аралықтардың қиылысуы: 12–15 пен басқа аралық [9-12-False]",
+   "outcome": "passed",
+   "seconds": 0.0004,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_periods_overlap[9-13-True]",
+   "title": "Аралықтардың қиылысуы: 12–15 пен басқа аралық [9-13-True]",
+   "outcome": "passed",
+   "seconds": 0.0004,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_periods_overlap[13-14-True]",
+   "title": "Аралықтардың қиылысуы: 12–15 пен басқа аралық [13-14-True]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_periods_overlap[15-16-False]",
+   "title": "Аралықтардың қиылысуы: 12–15 пен басқа аралық [15-16-False]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_booking_phase[\\u0430\\u043b\\u0434\\u0430]",
+   "title": "Бронның кезеңі уақыттан есептеледі [алда]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_booking_phase[\\u0436\\u04af\\u0440\\u0456\\u043f \\u0436\\u0430\\u0442\\u044b\\u0440]",
+   "title": "Бронның кезеңі уақыттан есептеледі [жүріп жатыр]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_booking_phase[\\u0430\\u044f\\u049b\\u0442\\u0430\\u043b\\u0434\\u044b]",
+   "title": "Бронның кезеңі уақыттан есептеледі [аяқталды]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_booking_phase[\\u0442\\u043e\\u049b\\u0442\\u0430\\u0442\\u044b\\u043b\\u0434\\u044b]",
+   "title": "Бронның кезеңі уақыттан есептеледі [тоқтатылды]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[available-items0-free]",
+   "title": "Картадағы төрт түс [available-items0-free]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[available-items1-occupied]",
+   "title": "Картадағы төрт түс [available-items1-occupied]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[available-items2-reserved]",
+   "title": "Картадағы төрт түс [available-items2-reserved]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[available-items3-free]",
+   "title": "Картадағы төрт түс [available-items3-free]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[occupied-items4-occupied]",
+   "title": "Картадағы төрт түс [occupied-items4-occupied]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[maintenance-items5-maintenance]",
+   "title": "Картадағы төрт түс [maintenance-items5-maintenance]",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_walk_in_hold",
+   "title": "Қонақ отырған орын бір сағатқа ғана ұсталады",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_validate_start",
+   "title": "Басталу уақытының ережелері",
+   "outcome": "passed",
+   "seconds": 0.0004,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_period_starts",
+   "title": "Статистика кезеңдері жыл ауысуын дұрыс өтеді",
+   "outcome": "passed",
+   "seconds": 0.0004,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_verify_password",
+   "title": "Хеш тексеру, бүлінген хеш те қате шығармайды",
+   "outcome": "passed",
+   "seconds": 0.1977,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_seed_is_repeatable",
+   "title": "Seed екі рет іске қосылса да, деректер қайталанбайды",
+   "outcome": "passed",
+   "seconds": 1.3819,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_run_command_output",
+   "title": "Команда шығысы мен коды алынады",
+   "outcome": "passed",
+   "seconds": 0.2093,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_run_command_timeout",
+   "title": "Ұзақ процесс уақыты біткенде тоқтатылады",
+   "outcome": "passed",
+   "seconds": 1.218,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_runner_lifecycle",
+   "title": "Бір уақытта бір тапсырма, тоқтату және нәтиже файлы",
+   "outcome": "passed",
+   "seconds": 0.0296,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_execute_statuses",
+   "title": "Сәтсіз тест failed, күтпеген тоқтау error күйін береді",
+   "outcome": "passed",
+   "seconds": 0.0047,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_run_bandit",
+   "title": "Bandit нәтижесі қауіп деңгейлеріне бөлінеді",
+   "outcome": "passed",
+   "seconds": 1.0167,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_parse_coverage",
+   "title": "Қамту: QA модулі бизнес-логикаға кірмейді",
+   "outcome": "passed",
+   "seconds": 0.0003,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_parse_locust",
+   "title": "Locust CSV файлынан P95, қате пайызы және ресурстар алынады",
+   "outcome": "passed",
+   "seconds": 0.0037,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_empty_summary",
+   "title": "Тест іске қосылмаса, нәтиже ойдан шығарылмайды",
+   "outcome": "passed",
+   "seconds": 0.0026,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_ci_status_without_git",
+   "title": "GitHub қосылмаса, build күйі көрсетілмейді",
+   "outcome": "passed",
+   "seconds": 0.0006,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_report_without_results",
+   "title": "Есеп нәтиже болмаса да жасалады және сан ойдан қоспайды",
+   "outcome": "passed",
+   "seconds": 2.6999,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_broken_run_is_reported",
+   "title": "Соңғы іске қосу қатемен тоқтаса, бұл жасырылмайды",
+   "outcome": "passed",
+   "seconds": 0.004,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_health",
+   "title": "Сервер жұмыс істеп тұр",
+   "outcome": "passed",
+   "seconds": 0.0217,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/health",
+     "expected": 200,
+     "actual": 200,
+     "ms": 20.7
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_computers_list",
+   "title": "Компьютерлер тізімі: 30 орын, 12/12/6",
+   "outcome": "passed",
+   "seconds": 0.0272,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/computers",
+     "expected": 200,
+     "actual": 200,
+     "ms": 26.4
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_computers_by_zone",
+   "title": "Аймақ бойынша сүзгі",
+   "outcome": "passed",
+   "seconds": 0.017,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/computers?zone=vip",
+     "expected": 200,
+     "actual": 200,
+     "ms": 16.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_computer_by_id",
+   "title": "Бір компьютердің деректері",
+   "outcome": "passed",
+   "seconds": 0.0233,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/computers/1",
+     "expected": 200,
+     "actual": 200,
+     "ms": 22.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_missing_computer",
+   "title": "Жоқ компьютер 404 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0199,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/computers/9999",
+     "expected": 404,
+     "actual": 404,
+     "ms": 10.9
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/computers/9999/busy",
+     "expected": 404,
+     "actual": 404,
+     "ms": 8.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_games_search_and_filter",
+   "title": "Ойын каталогы: іздеу, санат, аймақ",
+   "outcome": "passed",
+   "seconds": 0.0343,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/games",
+     "expected": 200,
+     "actual": 200,
+     "ms": 14.0
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/games?search=ШУТЕР",
+     "expected": 200,
+     "actual": 200,
+     "ms": 9.0
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/games?category=sport&zone=vip",
+     "expected": 200,
+     "actual": 200,
+     "ms": 9.9
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_zones_and_stats",
+   "title": "Тарифтер мен жалпы статистика",
+   "outcome": "passed",
+   "seconds": 0.0229,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/zones",
+     "expected": 200,
+     "actual": 200,
+     "ms": 11.4
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/stats",
+     "expected": 200,
+     "actual": 200,
+     "ms": 10.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_create_booking",
+   "title": "Брон жасау 201 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0225,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 21.7
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_delete_booking",
+   "title": "Броннан бас тарту 204 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0789,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 40.6
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/bookings/1",
+     "expected": 204,
+     "actual": 204,
+     "ms": 19.3
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/bookings",
+     "expected": 200,
+     "actual": 200,
+     "ms": 17.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_booking_conflict",
+   "title": "Бос емес уақыт 409 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0293,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.0
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 409,
+     "actual": 409,
+     "ms": 11.2
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_missing_booking",
+   "title": "Жоқ брон 404 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0202,
+   "http": [
+    {
+     "method": "DELETE",
+     "endpoint": "/api/bookings/9999",
+     "expected": 404,
+     "actual": 404,
+     "ms": 9.4
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 404,
+     "actual": 404,
+     "ms": 9.9
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_update_profile",
+   "title": "Профильді PUT арқылы өзгерту",
+   "outcome": "passed",
+   "seconds": 0.0159,
+   "http": [
+    {
+     "method": "PUT",
+     "endpoint": "/api/me",
+     "expected": 200,
+     "actual": 200,
+     "ms": 15.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_empty_body",
+   "title": "Бос дене 422 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0083,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 7.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_broken_json",
+   "title": "Бұзылған JSON 400 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0057,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 400,
+     "actual": 400,
+     "ms": 5.0
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_auth_required",
+   "title": "Токенсіз сұраныс 401 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0153,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/bookings",
+     "expected": 401,
+     "actual": 401,
+     "ms": 7.4
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 401,
+     "actual": 401,
+     "ms": 6.9
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_admin_required",
+   "title": "Ойыншыға әкімші API жабық, 403",
+   "outcome": "passed",
+   "seconds": 0.0199,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/admin/computers",
+     "expected": 403,
+     "actual": 403,
+     "ms": 9.7
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/admin/users",
+     "expected": 403,
+     "actual": 403,
+     "ms": 9.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_computer_crud",
+   "title": "Компьютердің толық циклі: POST, PUT, PUT status, DELETE",
+   "outcome": "passed",
+   "seconds": 0.0967,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/admin/computers",
+     "expected": 201,
+     "actual": 201,
+     "ms": 19.0
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/admin/computers",
+     "expected": 409,
+     "actual": 409,
+     "ms": 10.8
+    },
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/computers/31",
+     "expected": 200,
+     "actual": 200,
+     "ms": 15.4
+    },
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/computers/31/status",
+     "expected": 200,
+     "actual": 200,
+     "ms": 14.2
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/computers/31",
+     "expected": 200,
+     "actual": 200,
+     "ms": 9.6
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/computers/31",
+     "expected": 204,
+     "actual": 204,
+     "ms": 15.5
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/computers/31",
+     "expected": 404,
+     "actual": 404,
+     "ms": 9.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_computer_unknown_zone",
+   "title": "Жоқ аймаққа компьютер қосу 404 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0101,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/admin/computers",
+     "expected": 404,
+     "actual": 404,
+     "ms": 9.4
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_zone_price",
+   "title": "Тариф өзгерсе, жаңа брон жаңа бағамен есептеледі",
+   "outcome": "passed",
+   "seconds": 0.0458,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.0
+    },
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/zones/1",
+     "expected": 200,
+     "actual": 200,
+     "ms": 13.3
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 14.0
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_admin_users",
+   "title": "Пайдаланушыны бұғаттау, жою және өзін өзгертуге тыйым",
+   "outcome": "passed",
+   "seconds": 0.063,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/admin/users",
+     "expected": 200,
+     "actual": 200,
+     "ms": 12.6
+    },
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/users/2",
+     "expected": 200,
+     "actual": 200,
+     "ms": 16.1
+    },
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/users/1",
+     "expected": 409,
+     "actual": 409,
+     "ms": 9.2
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/users/3",
+     "expected": 204,
+     "actual": 204,
+     "ms": 13.5
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/users/9999",
+     "expected": 404,
+     "actual": 404,
+     "ms": 9.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_admin_stats_and_audit",
+   "title": "Статистика кезеңдері және әрекеттер журналы",
+   "outcome": "passed",
+   "seconds": 0.0696,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/admin/stats?group=day",
+     "expected": 200,
+     "actual": 200,
+     "ms": 13.9
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/admin/stats?group=week",
+     "expected": 200,
+     "actual": 200,
+     "ms": 13.4
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/admin/stats?group=month",
+     "expected": 200,
+     "actual": 200,
+     "ms": 13.1
+    },
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/zones/1",
+     "expected": 200,
+     "actual": 200,
+     "ms": 14.9
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/admin/audit",
+     "expected": 200,
+     "actual": 200,
+     "ms": 12.2
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "api",
+   "name": "test_unknown_route",
+   "title": "Жоқ маршрут 404 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0072,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/no-such-route",
+     "expected": 404,
+     "actual": 404,
+     "ms": 6.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_connection",
+   "title": "SQLite қосылымы: WAL режимі және сыртқы кілттер қосулы",
+   "outcome": "passed",
+   "seconds": 0.004,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_integrity_check",
+   "title": "PRAGMA integrity_check қатесіз",
+   "outcome": "passed",
+   "seconds": 0.0034,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_create_and_read",
+   "title": "Create және Read",
+   "outcome": "passed",
+   "seconds": 0.0089,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_update",
+   "title": "Update",
+   "outcome": "passed",
+   "seconds": 0.0085,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_delete",
+   "title": "Delete",
+   "outcome": "passed",
+   "seconds": 0.0092,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_transaction_is_atomic",
+   "title": "Транзакция: екінші жазба қате болса, біріншісі де сақталмайды",
+   "outcome": "passed",
+   "seconds": 0.0055,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_rollback",
+   "title": "Rollback өзгерісті кері қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0054,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_uncommitted_is_invisible",
+   "title": "Аяқталмаған транзакция басқа қосылымға көрінбейді",
+   "outcome": "passed",
+   "seconds": 0.0056,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_unique_email",
+   "title": "Email қайталанбайды",
+   "outcome": "passed",
+   "seconds": 0.0039,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_unique_label",
+   "title": "Белсенді компьютер атауы қайталанбайды, архивтегісі кедергі емес",
+   "outcome": "passed",
+   "seconds": 0.0095,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_foreign_keys",
+   "title": "Жоқ пайдаланушыға брон жазылмайды",
+   "outcome": "passed",
+   "seconds": 0.0046,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_delete_restricted",
+   "title": "Броны бар пайдаланушыны базадан өшіруге болмайды",
+   "outcome": "passed",
+   "seconds": 0.0086,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_relationships",
+   "title": "Кестелер байланысы: брон, компьютер, аймақ, пайдаланушы",
+   "outcome": "passed",
+   "seconds": 0.0214,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_check_constraints",
+   "title": "CHECK: соңы басынан ерте, рөл белгісіз болса, жазба қабылданбайды",
+   "outcome": "passed",
+   "seconds": 0.0044,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_double_booking_trigger",
+   "title": "Қосарлы брон: код тексерісін айналып өтсе де, триггер тоқтатады",
+   "outcome": "passed",
+   "seconds": 0.0126,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_trigger_on_update",
+   "title": "Тоқтатылған бронды бос емес уақытқа қайтару мүмкін емес",
+   "outcome": "passed",
+   "seconds": 0.0093,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_adjacent_bookings_allowed",
+   "title": "Бірі біткен сәтте басталатын брон қабылданады",
+   "outcome": "passed",
+   "seconds": 0.0112,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_time_is_stored_in_utc",
+   "title": "Уақыт UTC түрінде сақталады, белдеусіз мән қабылданбайды",
+   "outcome": "passed",
+   "seconds": 0.0089,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "database",
+   "name": "test_write_lock",
+   "title": "BEGIN IMMEDIATE: бір уақытта бір ғана жазушы",
+   "outcome": "passed",
+   "seconds": 0.0601,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_register_starts_session",
+   "title": "Тіркелген соң сессия бірден ашылады",
+   "outcome": "passed",
+   "seconds": 0.0789,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 201,
+     "actual": 201,
+     "ms": 67.3
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 200,
+     "actual": 200,
+     "ms": 10.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_register_duplicate",
+   "title": "Бір email екі рет тіркелмейді, регистр маңызды емес",
+   "outcome": "passed",
+   "seconds": 0.1244,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 201,
+     "actual": 201,
+     "ms": 65.4
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 409,
+     "actual": 409,
+     "ms": 57.8
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_login_and_logout",
+   "title": "Кіру мен шығу cookie арқылы жұмыс істейді",
+   "outcome": "passed",
+   "seconds": 0.0852,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 200,
+     "actual": 200,
+     "ms": 61.5
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 200,
+     "actual": 200,
+     "ms": 8.7
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/logout",
+     "expected": 204,
+     "actual": 204,
+     "ms": 6.7
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 6.4
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_bad_login[\\u049b\\u0430\\u0442\\u0435 \\u049b\\u04b1\\u043f\\u0438\\u044f\\u0441\\u04e9\\u0437]",
+   "title": "Қате кіру деректері бірдей хабарлама береді [қате құпиясөз]",
+   "outcome": "passed",
+   "seconds": 0.0627,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 401,
+     "actual": 401,
+     "ms": 61.9
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_bad_login[\\u0436\\u043e\\u049b email]",
+   "title": "Қате кіру деректері бірдей хабарлама береді [жоқ email]",
+   "outcome": "passed",
+   "seconds": 0.061,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 401,
+     "actual": 401,
+     "ms": 60.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_blocked_user",
+   "title": "Бұғатталған пайдаланушы кіре де, әрекет жасай да алмайды",
+   "outcome": "passed",
+   "seconds": 0.083,
+   "http": [
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/users/2",
+     "expected": 200,
+     "actual": 200,
+     "ms": 15.7
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 403,
+     "actual": 403,
+     "ms": 7.7
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 403,
+     "actual": 403,
+     "ms": 58.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_password_change_revokes_tokens",
+   "title": "Құпиясөз ауысқанда ескі токендер жарамсыз болады",
+   "outcome": "passed",
+   "seconds": 0.132,
+   "http": [
+    {
+     "method": "PUT",
+     "endpoint": "/api/me/password",
+     "expected": 200,
+     "actual": 200,
+     "ms": 113.7
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 7.8
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 200,
+     "actual": 200,
+     "ms": 9.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_password_change_needs_current",
+   "title": "Қазіргі құпиясөз қате болса, ауыстыруға болмайды",
+   "outcome": "passed",
+   "seconds": 0.0594,
+   "http": [
+    {
+     "method": "PUT",
+     "endpoint": "/api/me/password",
+     "expected": 400,
+     "actual": 400,
+     "ms": 58.7
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_cookie_flags",
+   "title": "Сессия cookie-і HttpOnly және SameSite=Strict",
+   "outcome": "passed",
+   "seconds": 0.1286,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "auth",
+   "name": "test_user_stats",
+   "title": "Жеке кабинет статистикасы брондардан есептеледі",
+   "outcome": "passed",
+   "seconds": 0.0368,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.4
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/me/stats",
+     "expected": 200,
+     "actual": 200,
+     "ms": 18.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_price[STANDARD 1 \\u0441\\u0430\\u0493]",
+   "title": "Баға аймақ тарифі мен ұзақтықтан есептеледі [STANDARD 1 сағ]",
+   "outcome": "passed",
+   "seconds": 0.0184,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_price[PRO 3 \\u0441\\u0430\\u0493]",
+   "title": "Баға аймақ тарифі мен ұзақтықтан есептеледі [PRO 3 сағ]",
+   "outcome": "passed",
+   "seconds": 0.019,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 18.2
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_price[VIP 12 \\u0441\\u0430\\u0493]",
+   "title": "Баға аймақ тарифі мен ұзақтықтан есептеледі [VIP 12 сағ]",
+   "outcome": "passed",
+   "seconds": 0.0182,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.4
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_overlap[\\u0431\\u0430\\u0441\\u044b \\u049b\\u0438\\u044b\\u043b\\u044b\\u0441\\u0430\\u0434\\u044b]",
+   "title": "12:00–14:00 броны бар орынға екінші сұраныс [басы қиылысады]",
+   "outcome": "passed",
+   "seconds": 0.0316,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 19.3
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 409,
+     "actual": 409,
+     "ms": 11.2
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_overlap[\\u0456\\u0448\\u0456\\u043d\\u0434\\u0435]",
+   "title": "12:00–14:00 броны бар орынға екінші сұраныс [ішінде]",
+   "outcome": "passed",
+   "seconds": 0.0298,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.2
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 409,
+     "actual": 409,
+     "ms": 11.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_overlap[\\u0442\\u043e\\u043b\\u044b\\u049b \\u0436\\u0430\\u0431\\u0430\\u0434\\u044b]",
+   "title": "12:00–14:00 броны бар орынға екінші сұраныс [толық жабады]",
+   "outcome": "passed",
+   "seconds": 0.0315,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 18.9
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 409,
+     "actual": 409,
+     "ms": 11.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_overlap[\\u043a\\u0435\\u0439\\u0456\\u043d \\u0436\\u0430\\u043b\\u0493\\u0430\\u0441]",
+   "title": "12:00–14:00 броны бар орынға екінші сұраныс [кейін жалғас]",
+   "outcome": "passed",
+   "seconds": 0.0321,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.5
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 13.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_overlap[\\u0431\\u04b1\\u0440\\u044b\\u043d \\u0436\\u0430\\u043b\\u0493\\u0430\\u0441]",
+   "title": "12:00–14:00 броны бар орынға екінші сұраныс [бұрын жалғас]",
+   "outcome": "passed",
+   "seconds": 0.0318,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.5
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 13.2
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_parallel_requests",
+   "title": "Он қатар сұраныстың тек біреуі ғана брон алады",
+   "outcome": "passed",
+   "seconds": 0.2496,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_cancelled_slot_is_free",
+   "title": "Тоқтатылған броннан кейін уақыт қайта босайды",
+   "outcome": "passed",
+   "seconds": 0.0443,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 18.6
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/bookings/1",
+     "expected": 204,
+     "actual": 204,
+     "ms": 11.1
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 13.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_cancel_twice",
+   "title": "Бір броннан екі рет бас тартуға болмайды",
+   "outcome": "passed",
+   "seconds": 0.0395,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 17.8
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/bookings/1",
+     "expected": 204,
+     "actual": 204,
+     "ms": 10.9
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/bookings/1",
+     "expected": 409,
+     "actual": 409,
+     "ms": 9.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_started_booking",
+   "title": "Басталған бронды ойыншы тоқтата алмайды, әкімші тоқтата алады",
+   "outcome": "passed",
+   "seconds": 0.0578,
+   "http": [
+    {
+     "method": "DELETE",
+     "endpoint": "/api/bookings/1",
+     "expected": 409,
+     "actual": 409,
+     "ms": 10.2
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/bookings/1",
+     "expected": 204,
+     "actual": 204,
+     "ms": 12.3
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/bookings/99",
+     "expected": 404,
+     "actual": 404,
+     "ms": 9.5
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/admin/bookings",
+     "expected": 200,
+     "actual": 200,
+     "ms": 19.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_booking_limit",
+   "title": "Ойыншыда ең көбі бес алдағы брон болады",
+   "outcome": "passed",
+   "seconds": 0.0817,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 16.8
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 13.1
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 13.0
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 13.5
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 13.0
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 409,
+     "actual": 409,
+     "ms": 9.8
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_maintenance_blocks_booking",
+   "title": "Техникалық қызметтегі орын брондалмайды",
+   "outcome": "passed",
+   "seconds": 0.0105,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 409,
+     "actual": 409,
+     "ms": 9.7
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_slot_availability",
+   "title": "Карта таңдалған уақыттағы бос орындарды көрсетеді",
+   "outcome": "passed",
+   "seconds": 0.0412,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 18.1
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/computers",
+     "expected": 200,
+     "actual": 200,
+     "ms": 11.7
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/computers/1/busy",
+     "expected": 200,
+     "actual": 200,
+     "ms": 9.7
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "booking",
+   "name": "test_delete_computer_with_bookings",
+   "title": "Алдағы броны бар компьютер жойылмайды, тарихы бары архивке өтеді",
+   "outcome": "passed",
+   "seconds": 0.0732,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 16.6
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/computers/1",
+     "expected": 409,
+     "actual": 409,
+     "ms": 10.6
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/bookings/1",
+     "expected": 204,
+     "actual": 204,
+     "ms": 10.9
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/computers/1",
+     "expected": 204,
+     "actual": 204,
+     "ms": 13.7
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/computers/1",
+     "expected": 404,
+     "actual": 404,
+     "ms": 7.8
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/users/2",
+     "expected": 409,
+     "actual": 409,
+     "ms": 10.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_weak_password[\\u0431\\u043e\\u0441]",
+   "title": "Әлсіз құпиясөз қабылданбайды [бос]",
+   "outcome": "passed",
+   "seconds": 0.0076,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.9
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_weak_password[\\u049b\\u044b\\u0441\\u049b\\u0430]",
+   "title": "Әлсіз құпиясөз қабылданбайды [қысқа]",
+   "outcome": "passed",
+   "seconds": 0.0075,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.8
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_weak_password[\\u0442\\u0435\\u043a \\u04d9\\u0440\\u0456\\u043f]",
+   "title": "Әлсіз құпиясөз қабылданбайды [тек әріп]",
+   "outcome": "passed",
+   "seconds": 0.0075,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.8
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_weak_password[\\u0442\\u0435\\u043a \\u0441\\u0430\\u043d]",
+   "title": "Әлсіз құпиясөз қабылданбайды [тек сан]",
+   "outcome": "passed",
+   "seconds": 0.0075,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.7
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_weak_password[\\u0442\\u044b\\u043c \\u04b1\\u0437\\u044b\\u043d]",
+   "title": "Әлсіз құпиясөз қабылданбайды [тым ұзын]",
+   "outcome": "passed",
+   "seconds": 0.0076,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.9
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_email[]",
+   "title": "Қате email қабылданбайды []",
+   "outcome": "passed",
+   "seconds": 0.0072,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_email[abc]",
+   "title": "Қате email қабылданбайды [abc]",
+   "outcome": "passed",
+   "seconds": 0.0076,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.8
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_email[a@b]",
+   "title": "Қате email қабылданбайды [a@b]",
+   "outcome": "passed",
+   "seconds": 0.0072,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_email[a b@example.com]",
+   "title": "Қате email қабылданбайды [a b@example.com]",
+   "outcome": "passed",
+   "seconds": 0.0082,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 7.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_blank_name",
+   "title": "Бос орыннан тұратын есім қабылданбайды",
+   "outcome": "passed",
+   "seconds": 0.0079,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 7.2
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_role_cannot_be_injected",
+   "title": "Тіркелу кезінде role өрісін қосуға болмайды",
+   "outcome": "passed",
+   "seconds": 0.0076,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 7.0
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_duration[0]",
+   "title": "Ұзақтық 1–12 аралығындағы бүтін сан [0]",
+   "outcome": "passed",
+   "seconds": 0.0094,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.7
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_duration[-1]",
+   "title": "Ұзақтық 1–12 аралығындағы бүтін сан [-1]",
+   "outcome": "passed",
+   "seconds": 0.0093,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_duration[13]",
+   "title": "Ұзақтық 1–12 аралығындағы бүтін сан [13]",
+   "outcome": "passed",
+   "seconds": 0.0087,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 422,
+     "actual": 422,
+     "ms": 7.9
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_duration[1.5]",
+   "title": "Ұзақтық 1–12 аралығындағы бүтін сан [1.5]",
+   "outcome": "passed",
+   "seconds": 0.009,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_duration[\\u0435\\u043a\\u0456]",
+   "title": "Ұзақтық 1–12 аралығындағы бүтін сан [екі]",
+   "outcome": "passed",
+   "seconds": 0.0092,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_start[\\u04e9\\u0442\\u043a\\u0435\\u043d \\u0443\\u0430\\u049b\\u044b\\u0442]",
+   "title": "Рұқсат етілмеген басталу уақыты 400 қайтарады [өткен уақыт]",
+   "outcome": "passed",
+   "seconds": 0.0093,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 400,
+     "actual": 400,
+     "ms": 8.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_start[30 \\u043a\\u04af\\u043d\\u043d\\u0435\\u043d \\u043a\\u0435\\u0439\\u0456\\u043d]",
+   "title": "Рұқсат етілмеген басталу уақыты 400 қайтарады [30 күннен кейін]",
+   "outcome": "passed",
+   "seconds": 0.0092,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 400,
+     "actual": 400,
+     "ms": 8.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_start[30 \\u043c\\u0438\\u043d\\u0443\\u0442\\u049b\\u0430 \\u0435\\u0441\\u0435\\u043b\\u0456 \\u0435\\u043c\\u0435\\u0441]",
+   "title": "Рұқсат етілмеген басталу уақыты 400 қайтарады [30 минутқа еселі емес]",
+   "outcome": "passed",
+   "seconds": 0.0093,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 400,
+     "actual": 400,
+     "ms": 8.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_start_without_timezone",
+   "title": "Уақыт белдеуі жоқ мән қабылданбайды",
+   "outcome": "passed",
+   "seconds": 0.0087,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.0
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_computer[change0]",
+   "title": "Компьютердің қате деректері қабылданбайды [change0]",
+   "outcome": "passed",
+   "seconds": 0.0096,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/admin/computers",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.8
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_computer[change1]",
+   "title": "Компьютердің қате деректері қабылданбайды [change1]",
+   "outcome": "passed",
+   "seconds": 0.0098,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/admin/computers",
+     "expected": 422,
+     "actual": 422,
+     "ms": 9.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_computer[change2]",
+   "title": "Компьютердің қате деректері қабылданбайды [change2]",
+   "outcome": "passed",
+   "seconds": 0.0094,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/admin/computers",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_computer[change3]",
+   "title": "Компьютердің қате деректері қабылданбайды [change3]",
+   "outcome": "passed",
+   "seconds": 0.0094,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/admin/computers",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_price[0]",
+   "title": "Тариф оң әрі шектен аспайтын сан [0]",
+   "outcome": "passed",
+   "seconds": 0.0099,
+   "http": [
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/zones/1",
+     "expected": 422,
+     "actual": 422,
+     "ms": 9.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_price[-100]",
+   "title": "Тариф оң әрі шектен аспайтын сан [-100]",
+   "outcome": "passed",
+   "seconds": 0.0096,
+   "http": [
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/zones/1",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.8
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_price[1000000]",
+   "title": "Тариф оң әрі шектен аспайтын сан [1000000]",
+   "outcome": "passed",
+   "seconds": 0.0093,
+   "http": [
+    {
+     "method": "PUT",
+     "endpoint": "/api/admin/zones/1",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_bad_profile",
+   "title": "Профильдегі қате телефон мен аватар",
+   "outcome": "passed",
+   "seconds": 0.0093,
+   "http": [
+    {
+     "method": "PUT",
+     "endpoint": "/api/me",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_extreme_values",
+   "title": "Тым үлкен id мен шеткі күн 500 емес, 422 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.0233,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/computers/100000000000000000000",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.7
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 422,
+     "actual": 422,
+     "ms": 8.7
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/computers?start_at=9999-12-31T23:00:00Z&hours=12",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "validation",
+   "name": "test_odd_timezone",
+   "title": "30 минуттық қадам UTC бойынша тексеріледі",
+   "outcome": "passed",
+   "seconds": 0.0099,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 400,
+     "actual": 400,
+     "ms": 9.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_password_hashing",
+   "title": "Базада құпиясөз емес, Argon2id хеші сақталады",
+   "outcome": "passed",
+   "seconds": 0.1018,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_admin_routes_anonymous",
+   "title": "Әкімші маршруттарының бәрі токенсіз 401 қайтарады",
+   "outcome": "passed",
+   "seconds": 0.1403,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_admin_routes_player",
+   "title": "Ойыншы әкімші маршруттарының ешқайсысына өте алмайды",
+   "outcome": "passed",
+   "seconds": 0.1607,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_foreign_booking",
+   "title": "Бөтен бронға қол жеткізу 404 қайтарады (IDOR қорғанысы)",
+   "outcome": "passed",
+   "seconds": 0.0281,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/bookings",
+     "expected": 201,
+     "actual": 201,
+     "ms": 16.9
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/bookings/1",
+     "expected": 404,
+     "actual": 404,
+     "ms": 10.2
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_brute_force",
+   "title": "Бес қате әрекеттен кейін кіру уақытша шектеледі",
+   "outcome": "passed",
+   "seconds": 0.3025,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 401,
+     "actual": 401,
+     "ms": 60.4
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 401,
+     "actual": 401,
+     "ms": 57.7
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 401,
+     "actual": 401,
+     "ms": 59.5
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 401,
+     "actual": 401,
+     "ms": 57.6
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 401,
+     "actual": 401,
+     "ms": 57.7
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 429,
+     "actual": 429,
+     "ms": 7.0
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_invalid_tokens[\\u049b\\u043e\\u049b\\u044b\\u0441]",
+   "title": "Жарамсыз JWT қабылданбайды [қоқыс]",
+   "outcome": "passed",
+   "seconds": 0.0079,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 7.3
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_invalid_tokens[\\u043c\\u0435\\u0440\\u0437\\u0456\\u043c\\u0456 \\u04e9\\u0442\\u043a\\u0435\\u043d]",
+   "title": "Жарамсыз JWT қабылданбайды [мерзімі өткен]",
+   "outcome": "passed",
+   "seconds": 0.0076,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 7.0
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_invalid_tokens[\\u049b\\u043e\\u043b\\u0442\\u0430\\u04a3\\u0431\\u0430\\u0441\\u044b \\u0431\\u04b1\\u0437\\u044b\\u043b\\u0493\\u0430\\u043d]",
+   "title": "Жарамсыз JWT қабылданбайды [қолтаңбасы бұзылған]",
+   "outcome": "passed",
+   "seconds": 0.0081,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 7.5
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_invalid_tokens[\\u0435\\u0441\\u043a\\u0456 \\u043d\\u04b1\\u0441\\u049b\\u0430]",
+   "title": "Жарамсыз JWT қабылданбайды [ескі нұсқа]",
+   "outcome": "passed",
+   "seconds": 0.0118,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 11.1
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_invalid_tokens[\\u0436\\u043e\\u049b \\u0430\\u0434\\u0430\\u043c]",
+   "title": "Жарамсыз JWT қабылданбайды [жоқ адам]",
+   "outcome": "passed",
+   "seconds": 0.0113,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 10.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_invalid_tokens[alg none]",
+   "title": "Жарамсыз JWT қабылданбайды [alg none]",
+   "outcome": "passed",
+   "seconds": 0.0081,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 7.4
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_sql_injection",
+   "title": "SQL инъекция жолдары кәдімгі мәтін ретінде өңделеді",
+   "outcome": "passed",
+   "seconds": 0.0298,
+   "http": [
+    {
+     "method": "GET",
+     "endpoint": "/api/games",
+     "expected": 200,
+     "actual": 200,
+     "ms": 11.7
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/computers",
+     "expected": 200,
+     "actual": 200,
+     "ms": 10.0
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/login",
+     "expected": 422,
+     "actual": 422,
+     "ms": 6.6
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_password_never_returned",
+   "title": "422 жауабында енгізілген құпиясөз қайталанбайды",
+   "outcome": "passed",
+   "seconds": 0.008,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 422,
+     "actual": 422,
+     "ms": 7.2
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_no_hash_in_responses",
+   "title": "API жауаптарында құпиясөз хеші жоқ",
+   "outcome": "passed",
+   "seconds": 0.032,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_logs_have_no_secrets",
+   "title": "Логтарда құпиясөз бен токен жоқ",
+   "outcome": "passed",
+   "seconds": 0.0744,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_internal_error_is_hidden",
+   "title": "Ішкі қате кезінде клиентке техникалық мәлімет берілмейді",
+   "outcome": "passed",
+   "seconds": 0.0152,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_security_headers",
+   "title": "Қауіпсіздік тақырыптары әр жауапта бар",
+   "outcome": "passed",
+   "seconds": 0.0068,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_cors_unknown_origin",
+   "title": "Бөтен сайтқа CORS рұқсаты берілмейді",
+   "outcome": "passed",
+   "seconds": 0.0139,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_runner_access[test-127.0.0.1-403]",
+   "title": "Тест іске қосу тек әзірлеу режимінде және осы компьютерден ашық [test-127.0.0.1-403]",
+   "outcome": "passed",
+   "seconds": 0.0098,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_runner_access[development-10.0.0.5-403]",
+   "title": "Тест іске қосу тек әзірлеу режимінде және осы компьютерден ашық [development-10.0.0.5-403]",
+   "outcome": "passed",
+   "seconds": 0.0102,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_runner_access[development-127.0.0.1-404]",
+   "title": "Тест іске қосу тек әзірлеу режимінде және осы компьютерден ашық [development-127.0.0.1-404]",
+   "outcome": "passed",
+   "seconds": 0.0107,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_deleted_user_token",
+   "title": "Жойылған адамның токені оның id-ін алған жаңа адамға жарамайды",
+   "outcome": "passed",
+   "seconds": 0.1459,
+   "http": [
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 201,
+     "actual": 201,
+     "ms": 64.9
+    },
+    {
+     "method": "DELETE",
+     "endpoint": "/api/admin/users/13",
+     "expected": 204,
+     "actual": 204,
+     "ms": 11.7
+    },
+    {
+     "method": "POST",
+     "endpoint": "/api/auth/register",
+     "expected": 201,
+     "actual": 201,
+     "ms": 59.0
+    },
+    {
+     "method": "GET",
+     "endpoint": "/api/me",
+     "expected": 401,
+     "actual": 401,
+     "ms": 8.0
+    }
+   ],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_secret_key_rules",
+   "title": "Қысқа кілт те, production режиміндегі бос кілт те қабылданбайды",
+   "outcome": "passed",
+   "seconds": 0.0073,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "security",
+   "name": "test_parallel_hash_limit",
+   "title": "Қатар кірулер жадты толтырмайды: бір мезетте ең көбі 4 хеш",
+   "outcome": "passed",
+   "seconds": 0.2073,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_home",
+   "title": "Басты бет нақты санды көрсетеді, батырма картаға апарады",
+   "outcome": "passed",
+   "seconds": 1.3035,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_register_book_cancel",
+   "title": "Тіркелу, VIP орынды брондау, бас тарту, шығу",
+   "outcome": "passed",
+   "seconds": 4.9408,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_slot_survives_changes_and_login",
+   "title": "Уақыт өзгергенде форма жабылмайды, кіргеннен кейін таңдау сақталады",
+   "outcome": "passed",
+   "seconds": 2.3768,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_login_error",
+   "title": "Қате құпиясөз түсінікті хабарлама береді",
+   "outcome": "passed",
+   "seconds": 1.0633,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_games_filter",
+   "title": "Ойын іздеу және санат сүзгісі",
+   "outcome": "passed",
+   "seconds": 1.1015,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_profile",
+   "title": "Профиль мен аватар өзгереді",
+   "outcome": "passed",
+   "seconds": 1.3055,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_player_cannot_open_admin",
+   "title": "Ойыншыға әкімші панелі ашылмайды",
+   "outcome": "passed",
+   "seconds": 1.8844,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_admin_manages_club",
+   "title": "Әкімші компьютер қосады, жояды, тарифті өзгертеді, бәрі журналға түседі",
+   "outcome": "passed",
+   "seconds": 2.9735,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_admin_pages_load",
+   "title": "Статистика, брондар, пайдаланушылар және QA беттері ашылады",
+   "outcome": "passed",
+   "seconds": 4.4744,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_defense",
+   "title": "Таныстырылым пернетақтамен ауысады",
+   "outcome": "passed",
+   "seconds": 1.314,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_mobile_layout[/]",
+   "title": "Телефон экранында бет көлденең жылжымайды [/]",
+   "outcome": "passed",
+   "seconds": 0.9428,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_mobile_layout[/booking]",
+   "title": "Телефон экранында бет көлденең жылжымайды [/booking]",
+   "outcome": "passed",
+   "seconds": 1.0754,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_mobile_layout[/games]",
+   "title": "Телефон экранында бет көлденең жылжымайды [/games]",
+   "outcome": "passed",
+   "seconds": 1.1106,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_mobile_layout[/qa]",
+   "title": "Телефон экранында бет көлденең жылжымайды [/qa]",
+   "outcome": "passed",
+   "seconds": 1.1064,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_mobile_layout[/defense]",
+   "title": "Телефон экранында бет көлденең жылжымайды [/defense]",
+   "outcome": "passed",
+   "seconds": 1.0765,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "e2e",
+   "name": "test_mobile_layout[/register]",
+   "title": "Телефон экранында бет көлденең жылжымайды [/register]",
+   "outcome": "passed",
+   "seconds": 1.0615,
+   "http": [],
+   "message": null
+  }
+ ],
+ "coverage": {
+  "total": 89.6,
+  "business": 96.8,
+  "files": [
+   {
+    "file": "app/bookings.py",
+    "statements": 93,
+    "covered": 88,
+    "percent": 94.6
+   },
+   {
+    "file": "app/config.py",
+    "statements": 34,
+    "covered": 33,
+    "percent": 97.1
+   },
+   {
+    "file": "app/database.py",
+    "statements": 35,
+    "covered": 35,
+    "percent": 100.0
+   },
+   {
+    "file": "app/main.py",
+    "statements": 71,
+    "covered": 70,
+    "percent": 98.6
+   },
+   {
+    "file": "app/models.py",
+    "statements": 88,
+    "covered": 88,
+    "percent": 100.0
+   },
+   {
+    "file": "app/qa/__main__.py",
+    "statements": 13,
+    "covered": 0,
+    "percent": 0.0
+   },
+   {
+    "file": "app/qa/report.py",
+    "statements": 296,
+    "covered": 252,
+    "percent": 85.1
+   },
+   {
+    "file": "app/qa/report_content.py",
+    "statements": 130,
+    "covered": 112,
+    "percent": 86.2
+   },
+   {
+    "file": "app/qa/runner.py",
+    "statements": 211,
+    "covered": 150,
+    "percent": 71.1
+   },
+   {
+    "file": "app/qa/server.py",
+    "statements": 57,
+    "covered": 52,
+    "percent": 91.2
+   },
+   {
+    "file": "app/qa/summary.py",
+    "statements": 107,
+    "covered": 81,
+    "percent": 75.7
+   },
+   {
+    "file": "app/qa/tasks.py",
+    "statements": 19,
+    "covered": 19,
+    "percent": 100.0
+   },
+   {
+    "file": "app/routers/admin.py",
+    "statements": 119,
+    "covered": 119,
+    "percent": 100.0
+   },
+   {
+    "file": "app/routers/auth.py",
+    "statements": 59,
+    "covered": 59,
+    "percent": 100.0
+   },
+   {
+    "file": "app/routers/bookings.py",
+    "statements": 26,
+    "covered": 26,
+    "percent": 100.0
+   },
+   {
+    "file": "app/routers/catalog.py",
+    "statements": 56,
+    "covered": 56,
+    "percent": 100.0
+   },
+   {
+    "file": "app/routers/qa.py",
+    "statements": 53,
+    "covered": 35,
+    "percent": 66.0
+   },
+   {
+    "file": "app/schemas.py",
+    "statements": 172,
+    "covered": 172,
+    "percent": 100.0
+   },
+   {
+    "file": "app/security.py",
+    "statements": 96,
+    "covered": 96,
+    "percent": 100.0
+   },
+   {
+    "file": "app/seed.py",
+    "statements": 131,
+    "covered": 120,
+    "percent": 91.6
+   },
+   {
+    "file": "app/stats.py",
+    "statements": 63,
+    "covered": 63,
+    "percent": 100.0
+   },
+   {
+    "file": "app/timeutils.py",
+    "statements": 21,
+    "covered": 21,
+    "percent": 100.0
+   }
+  ]
+ },
+ "bandit": {
+  "lines": 2953,
+  "suppressed": 9,
+  "high": 0,
+  "medium": 0,
+  "low": 0,
+  "issues": []
+ },
+ "finished_at": "2026-12-07T22:12:04.448693+00:00",
+ "seconds": 63.0
+}

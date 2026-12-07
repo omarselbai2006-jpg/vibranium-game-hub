@@ -1,0 +1,14 @@
+.env
+.venv/
+node_modules/
+dist/
+*.tsbuildinfo
+backend/data/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+reports/ci/
+reports/coverage*/
+*.log

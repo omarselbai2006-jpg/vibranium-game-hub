@@ -1,0 +1,11 @@
+-r requirements.in
+pytest
+pytest-cov
+httpx
+playwright
+locust
+bandit
+ruff
+mypy
+types-psutil
+pyyaml

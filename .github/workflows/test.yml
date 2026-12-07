@@ -1,0 +1,90 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"
+
+jobs:
+  quality:
+    name: Lint және типтер
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements-dev.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Installation
+        run: |
+          pip install -r backend/requirements-dev.txt
+          npm ci --prefix frontend
+      - name: Backend Lint
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Frontend Lint
+        run: npm run lint --prefix frontend
+      - name: Type Checking
+        run: |
+          mypy
+          npm run typecheck --prefix frontend
+
+  tests:
+    name: Тесттер
+    needs: quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements-dev.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Installation
+        run: |
+          mkdir -p reports/ci
+          pip install -r backend/requirements-dev.txt
+          npm ci --prefix frontend
+          playwright install --with-deps chromium
+      - name: Unit Testing
+        run: pytest tests/test_unit.py --cov --junitxml=reports/ci/unit.xml
+      - name: Integration Testing
+        run: >
+          pytest tests/test_api.py tests/test_database.py tests/test_auth.py
+          tests/test_booking.py tests/test_validation.py
+          --cov --cov-append --junitxml=reports/ci/integration.xml
+      - name: Security Analysis
+        run: |
+          bandit -r backend/app
+          pytest tests/test_security.py --cov --cov-append --cov-report=xml:reports/ci/coverage.xml --cov-report=term --junitxml=reports/ci/security.xml
+      - name: Frontend Build
+        run: npm run build --prefix frontend
+      - name: End-to-End Testing
+        run: pytest tests/test_e2e.py --junitxml=reports/ci/e2e.xml
+      - name: Test Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-report
+          path: reports/ci
