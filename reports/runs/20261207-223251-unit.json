@@ -1,0 +1,290 @@
+{
+ "id": "20261207-223251-unit",
+ "task": "unit",
+ "title": "Unit",
+ "status": "passed",
+ "started_at": "2026-12-07T22:32:51.611437+00:00",
+ "cases": [
+  {
+   "category": "unit",
+   "name": "test_booking_price",
+   "title": "Баға формуласы",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_periods_overlap[9-12-False]",
+   "title": "Аралықтардың қиылысуы: 12–15 пен басқа аралық [9-12-False]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_periods_overlap[9-13-True]",
+   "title": "Аралықтардың қиылысуы: 12–15 пен басқа аралық [9-13-True]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_periods_overlap[13-14-True]",
+   "title": "Аралықтардың қиылысуы: 12–15 пен басқа аралық [13-14-True]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_periods_overlap[15-16-False]",
+   "title": "Аралықтардың қиылысуы: 12–15 пен басқа аралық [15-16-False]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_booking_phase[\\u0430\\u043b\\u0434\\u0430]",
+   "title": "Бронның кезеңі уақыттан есептеледі [алда]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_booking_phase[\\u0436\\u04af\\u0440\\u0456\\u043f \\u0436\\u0430\\u0442\\u044b\\u0440]",
+   "title": "Бронның кезеңі уақыттан есептеледі [жүріп жатыр]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_booking_phase[\\u0430\\u044f\\u049b\\u0442\\u0430\\u043b\\u0434\\u044b]",
+   "title": "Бронның кезеңі уақыттан есептеледі [аяқталды]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_booking_phase[\\u0442\\u043e\\u049b\\u0442\\u0430\\u0442\\u044b\\u043b\\u0434\\u044b]",
+   "title": "Бронның кезеңі уақыттан есептеледі [тоқтатылды]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[available-items0-free]",
+   "title": "Картадағы төрт түс [available-items0-free]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[available-items1-occupied]",
+   "title": "Картадағы төрт түс [available-items1-occupied]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[available-items2-reserved]",
+   "title": "Картадағы төрт түс [available-items2-reserved]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[available-items3-free]",
+   "title": "Картадағы төрт түс [available-items3-free]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[occupied-items4-occupied]",
+   "title": "Картадағы төрт түс [occupied-items4-occupied]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_live_status[maintenance-items5-maintenance]",
+   "title": "Картадағы төрт түс [maintenance-items5-maintenance]",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_walk_in_hold",
+   "title": "Қонақ отырған орын бір сағатқа ғана ұсталады",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_validate_start",
+   "title": "Басталу уақытының ережелері",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_period_starts",
+   "title": "Статистика кезеңдері жыл ауысуын дұрыс өтеді",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_verify_password",
+   "title": "Хеш тексеру, бүлінген хеш те қате шығармайды",
+   "outcome": "passed",
+   "seconds": 0.2135,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_seed_is_repeatable",
+   "title": "Seed екі рет іске қосылса да, деректер қайталанбайды",
+   "outcome": "passed",
+   "seconds": 0.6145,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_run_command_output",
+   "title": "Команда шығысы мен коды алынады",
+   "outcome": "passed",
+   "seconds": 0.2071,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_run_command_timeout",
+   "title": "Ұзақ процесс уақыты біткенде тоқтатылады",
+   "outcome": "passed",
+   "seconds": 1.2174,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_runner_lifecycle",
+   "title": "Бір уақытта бір тапсырма, тоқтату және нәтиже файлы",
+   "outcome": "passed",
+   "seconds": 0.0283,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_execute_statuses",
+   "title": "Сәтсіз тест failed, күтпеген тоқтау error күйін береді",
+   "outcome": "passed",
+   "seconds": 0.0042,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_run_bandit",
+   "title": "Bandit нәтижесі қауіп деңгейлеріне бөлінеді",
+   "outcome": "passed",
+   "seconds": 1.0174,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_parse_coverage",
+   "title": "Қамту: QA модулі бизнес-логикаға кірмейді",
+   "outcome": "passed",
+   "seconds": 0.0002,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_parse_locust",
+   "title": "Locust CSV файлынан P95, қате пайызы және ресурстар алынады",
+   "outcome": "passed",
+   "seconds": 0.0054,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_empty_summary",
+   "title": "Тест іске қосылмаса, нәтиже ойдан шығарылмайды",
+   "outcome": "passed",
+   "seconds": 1.1245,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_ci_status_without_git",
+   "title": "GitHub қосылмаса, build күйі көрсетілмейді",
+   "outcome": "passed",
+   "seconds": 0.0004,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_report_without_results",
+   "title": "Есеп нәтиже болмаса да жасалады және сан ойдан қоспайды",
+   "outcome": "passed",
+   "seconds": 1.9882,
+   "http": [],
+   "message": null
+  },
+  {
+   "category": "unit",
+   "name": "test_broken_run_is_reported",
+   "title": "Соңғы іске қосу қатемен тоқтаса, бұл жасырылмайды",
+   "outcome": "passed",
+   "seconds": 0.0036,
+   "http": [],
+   "message": null
+  }
+ ],
+ "finished_at": "2026-12-07T22:33:02.560914+00:00",
+ "seconds": 10.9
+}
